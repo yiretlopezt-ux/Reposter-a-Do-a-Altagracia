@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Repostería Doña Altagracia</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <a class="salto-contenido" href="#contenido">Saltar al contenido</a>
+
+  <div class="pagina">
+    <header class="cabecera">
+      <a class="marca" href="#inicio">
+        <span class="marca__inicial" aria-hidden="true">A</span>
+        <span class="marca__texto">Doña Altagracia</span>
+      </a>
+      <nav class="navegacion" aria-label="Principal">
+        <ul class="navegacion__lista">
+          <li><a class="navegacion__enlace" href="#productos">Productos</a></li>
+          <li><a class="navegacion__enlace" href="#nosotros">Nosotros</a></li>
+          <li><a class="navegacion__enlace" href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="portada" id="inicio">
+      <p class="portada__etiqueta">Hecho en casa desde 1987</p>
+      <h1 class="portada__titulo">Dulces que saben a domingo</h1>
+      <p class="portada__texto">Tortas, panes y postres horneados cada mañana en nuestro
+        obrador del centro. Pedidos con 24 horas de anticipación.</p>
+      <a class="boton" href="#productos">Ver el catálogo</a>
+    </section>
+
+    <main class="contenido" id="contenido">
+      <section class="productos" id="productos" aria-labelledby="titulo-productos">
+        <h2 class="seccion__titulo" id="titulo-productos">Nuestros favoritos</h2>
+        <div class="tarjetas">
+          <article class="tarjeta">
+            <div class="tarjeta__figura tarjeta__figura--torta" role="img" aria-label="Torta de chocolate"></div>
+            <div class="tarjeta__cuerpo">
+              <h3 class="tarjeta__titulo">Torta de chocolate</h3>
+              <p class="tarjeta__texto">Bizcocho húmedo con ganache de cacao al 70 %.</p>
+              <p class="tarjeta__precio">RD$ 1 850</p>
+            </div>
+          </article>
+
+          <article class="tarjeta">
+            <div class="tarjeta__figura tarjeta__figura--pan" role="img" aria-label="Pan de masa madre"></div>
+            <div class="tarjeta__cuerpo">
+              <h3 class="tarjeta__titulo">Pan de masa madre</h3>
+              <p class="tarjeta__texto">Fermentación lenta de 18 horas, corteza crujiente.</p>
+              <p class="tarjeta__precio">RD$ 320</p>
+            </div>
+          </article>
+
+          <article class="tarjeta">
+            <div class="tarjeta__figura tarjeta__figura--postre" role="img" aria-label="Postre de temporada"></div>
+            <div class="tarjeta__cuerpo">
+              <h3 class="tarjeta__titulo">Postre de temporada</h3>
+              <p class="tarjeta__texto">Cambia cada semana según la fruta del mercado.</p>
+              <p class="tarjeta__precio">RD$ 240</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <aside class="aviso" id="nosotros">
+        <h2 class="aviso__titulo">Pedidos especiales</h2>
+        <p class="aviso__texto">Para bodas y cumpleaños trabajamos con una semana de
+          antelación. Escríbanos y armamos la mesa dulce completa.</p>
+        <a class="boton boton--secundario" href="#contacto">Solicitar cotización</a>
+      </aside>
+    </main>
+
+    <footer class="pie" id="contacto">
+      <p class="pie__texto">Calle Duarte 45, Santo Domingo · 809-555-0142</p>
+      <ul class="pie__lista">
+        <li><a class="pie__enlace" href="#inicio">Inicio</a></li>
+        <li><a class="pie__enlace" href="#productos">Productos</a></li>
+        <li><a class="pie__enlace" href="#nosotros">Nosotros</a></li>
+      </ul>
+    </footer>
+  </div>
+</body>
+</html>
