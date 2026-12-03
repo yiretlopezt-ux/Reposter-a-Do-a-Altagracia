@@ -17,6 +17,14 @@
   --color-acento: #7a4e00;
   --color-borde: #d9c7b4;
 
+  /* Color de las ilustraciones (degradados de las tarjetas, sin texto encima) */
+  --color-torta-1: #5b3427;
+  --color-torta-2: #a86a4b;
+  --color-pan-1: #a87a3c;
+  --color-pan-2: #e0bd82;
+  --color-postre-1: var(--color-primario);
+  --color-postre-2: #e889a8;
+
   /* Tipografía */
   --fuente-texto: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --fuente-titulo: Georgia, "Times New Roman", serif;
@@ -273,15 +281,15 @@ img {
 }
 
 .tarjeta__figura--torta {
-  background-image: linear-gradient(135deg, #5b3427, #a86a4b);
+  background-image: linear-gradient(135deg, var(--color-torta-1), var(--color-torta-2));
 }
 
 .tarjeta__figura--pan {
-  background-image: linear-gradient(135deg, #a87a3c, #e0bd82);
+  background-image: linear-gradient(135deg, var(--color-pan-1), var(--color-pan-2));
 }
 
 .tarjeta__figura--postre {
-  background-image: linear-gradient(135deg, #a81e4d, #e889a8);
+  background-image: linear-gradient(135deg, var(--color-postre-1), var(--color-postre-2));
 }
 
 .tarjeta__cuerpo {
